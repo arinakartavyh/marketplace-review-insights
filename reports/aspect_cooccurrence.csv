@@ -1,0 +1,8 @@
+,size_fit,quality,defect_on_arrival,not_as_described,wrong_or_incomplete,delivery_packaging_service,price_value
+size_fit,3298,974,395,800,282,111,96
+quality,974,24971,1910,2635,620,377,2526
+defect_on_arrival,395,1910,9429,114,647,4435,85
+not_as_described,800,2635,114,5602,1007,278,452
+wrong_or_incomplete,282,620,647,1007,10167,2533,260
+delivery_packaging_service,111,377,4435,278,2533,7881,284
+price_value,96,2526,85,452,260,284,3026

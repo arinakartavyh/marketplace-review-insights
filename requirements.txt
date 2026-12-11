@@ -1,0 +1,9 @@
+torch>=2.2
+transformers>=4.40
+scikit-learn>=1.4
+scipy>=1.11
+pandas>=2.1
+pyarrow>=14
+numpy>=1.26
+matplotlib>=3.8
+zstandard>=0.22
